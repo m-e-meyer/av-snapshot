@@ -803,3 +803,6 @@
 803	candy corn corpsetini
 804	corpsesicle on the beach
 805	cotton candy corpsedriver
+806	Hades Bee's Knees
+807	Manhabbadon
+808	Vesperebus

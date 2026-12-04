@@ -325,4 +325,4 @@
 325	Bear Tattoo	beartat	-	-	-	-	-	-	-	-	-
 326	Bull Tattoo	bulltat	-	-	-	-	-	-	-	-	-
 327	Rose Tattoo	rosetat	black thorn crown	black thorn whip	black thorn sarong	black thorn necklace	-	-	-	-	-
-
+328	Hellish Leathers	cenotat	Hellish gimp mask	Hellish harness	Hellish chaps	Hellish face-knife|Hellish pocketwatch|Hellish poppet|Hellish swizzle stick|Hellish bib|Hellish belt|Hellish lip coil	-	-	-	-	-

@@ -315,6 +315,21 @@ int num_items(string name)
 	return amt;
 }
 
+# name argument may be an item name, or a vertical-bar-delimited set of item names
+int num_group_items(string name)
+{
+	if (name.contains_text("|")) {
+		string[int] names = name.split_string("\\|");
+		int result = 0;
+		foreach i, n in names {
+			result += num_items(n);
+			//print(`Add {n}: {result}`);
+		}
+		return result;
+	} else {
+		return num_items(name);
+	}
+}
 
 
 ###########################################################################
@@ -371,24 +386,24 @@ int tattoo_check(string html, string outfit, string gif, string i1, string i2, s
 	# Let's see if the user has the pieces needed to make the outfit for the tattoo
 	if (is_empty(i1))	// Return if outfit doesn't exist
 		return 0;
-	if (num_items(i1) == 0)	// Stop if the player doesn't even have item 1
+	if (num_group_items(i1) == 0)	// Stop if the player doesn't even have item 1
 		return 0;
 	if (is_empty(i2))  return 2;	// If we have all previous items, we succeeded
-	if (num_items(i2) == 0)  return 0;  // If we lack an item, we failed
+	if (num_group_items(i2) == 0)  return 0;  // If we lack an item, we failed
 	if (is_empty(i3))  return 2;	
-	if (num_items(i3) == 0)  return 0;  
+	if (num_group_items(i3) == 0)  return 0;  
 	if (is_empty(i4))  return 2;	
-	if (num_items(i4) == 0)  return 0;  
+	if (num_group_items(i4) == 0)  return 0;  
 	if (is_empty(i5))  return 2;	
-	if (num_items(i5) == 0)  return 0;  
+	if (num_group_items(i5) == 0)  return 0;  
 	if (is_empty(i6))  return 2;	
-	if (num_items(i6) == 0)  return 0;  
+	if (num_group_items(i6) == 0)  return 0;  
 	if (is_empty(i7))  return 2;	
-	if (num_items(i7) == 0)  return 0;  
+	if (num_group_items(i7) == 0)  return 0;  
 	if (is_empty(i8))  return 2;	
-	if (num_items(i8) == 0)  return 0;  
+	if (num_group_items(i8) == 0)  return 0;  
 	if (is_empty(i9))  return 2;	
-	if (num_items(i9) == 0)  return 0;  
+	if (num_group_items(i9) == 0)  return 0;  
 
 	return 2;
 }

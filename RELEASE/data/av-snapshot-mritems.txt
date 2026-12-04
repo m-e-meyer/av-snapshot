@@ -305,3 +305,4 @@
 305	f	meat shield toddler	Meat Shield Maiden	-	-	-	-	-
 306	it	black rosebud	black garden rose	The Black Rose Garden	-	-	-	-
 307	i	unopened legendary acorndion	legendary acorndion	-	-	-	-	-
+308	i	boxed Hell's Bell Choir	Hell's Bell Choir	-	-	-	-	-
