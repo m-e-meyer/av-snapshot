@@ -807,3 +807,14 @@
 807	The Wizard's Android	android	-	-	-	-	-
 808	tactical jester's cap	jestercap	-	-	-	-	-
 809	Thwaitgold red and blue beetle statuette	thwaitredblue	-	-	-	-	-
+810 Super Crimboman Ultra Mega Hypersword	-	-	-	-	-
+810	Super Crimboman Ultra Mega Hypersword	voltronsword	-	-	-	-	-
+811	bubble-wrap simulator	bubblewrap4	-	-	-	-	-
+812	blind-packed capsule toy	toycapsure	-	-	-	-	-
+813	brainwave-controlled unicorn horn	unihorn	-	-	-	-	-
+814	electronic dulcimer pants	dulcimerpants	-	-	-	-	-
+815	Frown Exerciser	frownexerciser	-	-	-	-	-
+816	BittyCar HotCar	bittycar	-	-	-	-	-
+817	BittyCar SoulCar	bittycar	-	-	-	-	-
+818	BittyCar MeatCar	bittycar	-	-	-	-	-
+819	ChibiBuddy&trade; (off)	chibibuddy	-	-	-	-	-
