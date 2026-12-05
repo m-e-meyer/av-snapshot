@@ -693,8 +693,8 @@ string check_levels(int num_levels)
 	//		[4] bellow, [5] fun, [6] carrot, [7] bear, [8] numberology, [9] safari, 
 	//		[10] implode, [11] hobotat,	[12:16] karma, 
 	//		manuel ([16:19] casual, [19:22] thourough, [22:25] exhaustive),
-	//		[25] telescope, [26:28] chessboard, [28:32] hobocodes, [32] optimality),
-	//		[33] chitin
+	//		[25] telescope, [26:28] chessboard, [28:32] hobocodes, [32] optimality,
+	//		[33] chitin, [34:35] gold stars, [36:37] silver moons, [38:39] bronze buttons
 	// hobotat's already been done by this point
 	string[int] levelmap = {
 		0:"46", 1:"47", 2:"48", 3:"117", 4:"118", 5:"121", 6:"128", 7:"134", 
@@ -712,6 +712,17 @@ string check_levels(int num_levels)
 	}
 	debug("You have "+k+" karma");
 	set_level_counter(12, k, num_levels, 4);
+	// Commendations
+	m = create_matcher("([0-9]+) Challenge Path (Gold Star|Silver Moon|Bronze Button)", karma);
+	while (find(m)) {
+		k = group(m, 1).to_int();
+		if (group(m, 2) == 'Gold Star')
+			set_level_counter(34, k, num_levels, 2);
+		else if (group(m, 2) == 'Silver Moon')
+			set_level_counter(36, k, num_levels, 2);
+		else if (group(m, 2) == 'Bronze Button')
+			set_level_counter(38, k, num_levels, 2);
+	}
 	// Manuel
 	string manuelHTML = visit_url("questlog.php?which=6&vl=-");
 	if(contains_text(manuelHTML, "Monster Manuel")) {

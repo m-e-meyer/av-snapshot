@@ -1626,10 +1626,24 @@ def o_consumption_booze(state):
 
 ###########################################################################
 
+def o_commendation(n36, commendation):
+	n = int(n36, 36)
+	if n > 0:
+		o(f"{commendation}: <b>{n}!</b><br/>")
+
 def o_various(state):
 	"""TODO"""
 	demonnames = list(map(escape, state['demonnames']+[""]+[""]+[""]))  # old versions had fewer demon names
 	levels = state['levels']
+	o("<h3>Challenge Path Commendations</h3>")
+	if levels[34:40] == "000000":
+		o("<p>None... <i>yet</i></p>")
+	else:
+		o("<p>")
+		o_commendation(levels[34:36], "Gold Buttons")
+		o_commendation(levels[36:38], "Silver Moons")
+		o_commendation(levels[38:40], "Bronze Buttons")
+		o("</p>")
 	o("<h3>Telescope</h3>")
 	scope_lvl = levels[25:26]
 	if scope_lvl == "0":
