@@ -1430,7 +1430,7 @@ def o_cool_necbromancer(state):
 	print_coolitem_table(state, None, (range(50, 53),))
 
 def o_cool_crimboku(state):
-	print_coolitem_table(state, None, (range(810, 819),))
+	print_coolitem_table(state, None, (range(810, 815), range(815, 820)))
 
 def o_cool_raiments(state):
 	print_coolitem_table(state, None, (range(120, 128),))
