@@ -1640,7 +1640,7 @@ def o_various(state):
 		o("<p>None... <i>yet</i></p>")
 	else:
 		o("<p>")
-		o_commendation(levels[34:36], "Gold Buttons")
+		o_commendation(levels[34:36], "Gold Stars")
 		o_commendation(levels[36:38], "Silver Moons")
 		o_commendation(levels[38:40], "Bronze Buttons")
 		o("</p>")
