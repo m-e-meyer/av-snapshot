@@ -6,6 +6,8 @@ cc_snapshot does:
 * ???
 * Profit!
 
+**To contributors**: Please branch from the **dev** branch, not the main branch.  That's what dev is for.  Thanks!
+
 # Contents
 1. [License](#license)
 2. [Installation](#installation)
