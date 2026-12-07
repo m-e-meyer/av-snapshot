@@ -1429,6 +1429,9 @@ def o_cool_arcade(state):
 def o_cool_necbromancer(state):
 	print_coolitem_table(state, None, (range(50, 53),))
 
+def o_cool_crimboku(state):
+	print_coolitem_table(state, None, (range(810, 814), range(814, 818)))
+
 def o_cool_raiments(state):
 	print_coolitem_table(state, None, (range(120, 128),))
 
@@ -1779,6 +1782,7 @@ def prepareResponse(argv, context):	 # pylint: disable=unused-argument
 			Section(2, "Moment of Reflection (2010)", "a6k", o_cool_reflection),
 			Section(2, "Arcade Games (2010)", "a6l", o_cool_arcade),
 			Section(2, "Necbromancer (2011)", "a6m", o_cool_necbromancer),
+			Section(2, "Crimboku (2012)", "a6mm", o_cool_crimboku),
 			Section(2, "Raiments of the Final Boss (2013)", "a6n", o_cool_raiments),
 			Section(2, "Psychoanalysis (2013)", "a6o", o_cool_psychoanalysis),
 			Section(2, "Warbear Crimbo (2013)", "a6p", o_cool_warbear),

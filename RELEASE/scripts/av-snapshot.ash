@@ -635,6 +635,9 @@ string check_coolitems()
 		if ((x == 760) && (get_property("pumpkinSpiceWhorlUsed") == "true")) {
 			n = n+1;
 		}
+		else if (x == 814) {
+			n = num_items("ChibiBuddy&trade; (on)") + num_items("ChibiBuddy&trade; (off)");
+		}
 		b.add_item_count(n);
 	}
 	return "&coolitems=" + b.base64_encode();
