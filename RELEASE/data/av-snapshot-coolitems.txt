@@ -815,3 +815,4 @@
 815	electronic dulcimer pants	dulcimerpants	-	-	-	-	-
 816	Frown Exerciser	frownexerciser	-	-	-	-	-
 817	Super Crimboman Ultra Mega Hypersword	voltronsword	-	-	-	-	-
+818	black sunglasses	hellglasses	-	-	-	-	-
