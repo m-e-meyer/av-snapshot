@@ -664,6 +664,9 @@ def o_nonstdskills(state):
 					(435, 436, 437, 438, 439, 0))
 	print_skill_row(state, 'Crimbo 2024<br/>Crrrrimbo', (441, 442, 443, 444, 445, 0))
 	print_skill_row(state, 'Crimbo 2025<br/>Smoldering Skeletons', (450, 451, 452, 453, 454, 455))
+	print_skill_multirow(state, 'Crimbo 2026<br/>Helluva Crimbo', 
+	                     ((458, 459, 460, 461, 462, 463), 
+	                      (464, 0, 0, 0, 0, 0)))
 	o('<tr><th colspan="7" class="miniheader">Other</th><tr>')
 	print_skill_row(state, 'Trader 2008', (144,0,0,0,0,0))
 	print_skill_row(state, 'The Suburbs of Dis', (187,188,189,0,0,0))

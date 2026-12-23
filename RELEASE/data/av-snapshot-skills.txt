@@ -455,3 +455,10 @@
 455	Holiday Burial Knowledge	+25% stats from Undead	-	pb	-	-	-	-
 456	Order a Kneecapping	Banish til rollover, 1/day	-	h	-	-	-	-
 457	Old Country Cooking	More dry noodles!	-	ph	-	-	-	-
+458	Envy Enthusiast	Envious spirits!	-	b	-	-	-	-
+459	Gluttony Enthusiast	Recover 1 fullness	from large item 1/day	bp	-	-	-	-
+460	Greed Enthusiast	+5% item	-	bp	-	-	-	-
+461	Lust Enthusiast	Relive fight 1/day	-	b	-	-	-	-
+462	Pride Enthusiast	+25% stats vs Stench mobs	-	bp	-	-	-	-
+463	Sloth Enthusiast	Free rest 5/day	-	bp	-	-	-	-
+464	Wrath Enthusiast	Free kill, looks red	-	b	-	-	-	-

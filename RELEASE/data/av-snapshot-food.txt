@@ -1044,3 +1044,12 @@
 1044	steak Tartarus
 1045	Sheolive bread
 1046	Discuit
+1047	deviled ham
+1048	bloodsicle
+1049	absent turkey
+1050	accursed fruit
+1051	unused birthday cupcake
+1052	tortured egg
+1053	slightly-burned popcorn
+1054	Lilith's pudding
+1055	single pomegranate seed

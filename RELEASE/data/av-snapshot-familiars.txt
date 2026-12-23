@@ -322,3 +322,8 @@
 322	Gross Prophet	prophet	gross prophet chrysalis	d	-	-	-	-	-
 323	Meat Shield Maiden	msm	meat shield toddler	p	-	-	-	-	-
 324	Weeping Cherub Statue	cherubawake	wide-eye cherub statue	d	-	-	-	-	-
+325	Bile-Drowned Soul	soul3	bile-drowned sinner	d	-	-	-	-	-
+326	Flame-Broiled Soul	soul1	flame-broiled sinner	d	-	-	-	-	-
+327	Flash-Frozen Soul	soul2	flash-frozen sinner	d	-	-	-	-	-
+328	Lard-Bound Soul	soul5	lard-bound sinner	d	-	-	-	-	-
+329	Oblivion-Haunted Soul	soul4	oblivion-haunted sinner	d	-	-	-	-	-
