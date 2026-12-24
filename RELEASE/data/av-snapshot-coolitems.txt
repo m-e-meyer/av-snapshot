@@ -816,3 +816,24 @@
 816	Frown Exerciser	frownexerciser	-	-	-	-	-
 817	Super Crimboman Ultra Mega Hypersword	voltronsword	-	-	-	-	-
 818	black sunglasses	hellglasses	-	-	-	-	-
+819	eye-crossing Crimbo sweater	c26sweater	-	-	-	-	-
+820	charred marionette	charmarion	-	-	-	-	-
+821	crusty sock monkey	crustmonkey	-	-	-	-	-
+822	Emetize-Me Emily	barfdoll	-	-	-	-	-
+823	familiar shackle	famshackle	-	-	-	-	-
+824	Madness Ball	madball	-	-	-	-	-
+825	snow devil	snowdevil	-	-	-	-	-
+826	Hellbarf belt buckle	hellbuckle4	-	-	-	-	-
+827	Hellflame belt buckle	hellbuckle2	-	-	-	-	-
+828	Hellforged belt buckle	hellbuckle1	-	-	-	-	-
+829	Hellfrost belt buckle	hellbuckle3	-	-	-	-	-
+830	Hellscream belt buckle	hellbuckle5	-	-	-	-	-
+831	Hellsmut belt buckle	hellbuckle6	-	-	-	-	-
+832	infernal jigsaw puzzle piece	hotpuzz	-	-	-	-	-
+833	demonhorn cap	1hornhat	-	-	-	-	-
+834	double-ended trumpet	2horn	-	-	-	-	-
+835	Helletite choker	hellechoker	-	-	-	-	-
+836	Helletite earrings	hellerings	-	-	-	-	-
+837	Helletite ring	hellering	-	-	-	-	-
+838	crown of Hell	hellcrown	-	-	-	-	-
+839	scepter of Hell	hellscepter	-	-	-	-	-

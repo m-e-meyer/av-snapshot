@@ -865,7 +865,8 @@ def o_other(state):
 		 (242, 246, 247, 248, 254, 260), 
 		 (271, 273, 274, 275, 276, 292),
 		 (294, 297, 298, 303, 306, 307),
-		 (308, 313, 316, 317, 325, 326)), levels)
+		 (308, 313, 316, 317, 325, 326),
+		 (329, 330, 0, 0, 0, 0)), levels)
 
 
 ###########################################################################
@@ -1546,6 +1547,12 @@ def o_cool_crrrrimbo(state):
 def o_cool_skelecrimbo(state):
 	print_coolitem_table(state, None, ((783, 784, 785, 786, 787, 788, 789),))
 
+def o_cool_helluvacrimbo(state):
+	print_coolitem_table(state, None, ((819, 820, 821, 822, 823, 824),
+	                                   (825, 826, 827, 828, 829, 830),
+									   (831, 832, 833, 834, 835, 836),
+									   (837, 838, 839, 0, 0, 0)))
+
 
 ###########################################################################
 
@@ -1814,6 +1821,7 @@ def prepareResponse(argv, context):	 # pylint: disable=unused-argument
 			Section(2, "Pirate Crrrrimbo (2024)", "a6zn", o_cool_crrrrimbo),
 			Section(2, "Skeleton Crimbo (2025)", "a6zo", o_cool_skelecrimbo),
 			Section(2, "Twitchery (most recent 2026)", "a6zj", o_cool_twitchery),
+			Section(2, "Helluva Crimbo (2026)", "a6zp", o_cool_helluvacrimbo),
 			Section(2, "Hair Club for Loathers", "a6zz", o_cool_hairclub)]),
 		Section(1, "Discoveries", "a7", o_pass, [
 			Section(2, "Cocktailcrafting", "a7a", o_disc_cocktailcrafting),
