@@ -837,3 +837,4 @@
 837	Helletite ring	hellering	-	-	-	-	-
 838	crown of Hell	hellcrown	-	-	-	-	-
 839	scepter of Hell	hellscepter	-	-	-	-	-
+840	d3-99	d3-99	-	-	-	-	-
