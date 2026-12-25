@@ -838,3 +838,5 @@
 838	crown of Hell	hellcrown	-	-	-	-	-
 839	scepter of Hell	hellscepter	-	-	-	-	-
 840	d3-99	d3-99	-	-	-	-	-
+841	gift-wrapping scissors	giftscissors	-	-	-	-	-
+842	demon cuticle	cuticle	-	-	-	-	-
